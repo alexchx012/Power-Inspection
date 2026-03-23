@@ -1,0 +1,15 @@
+# Large reference assets kept out of the repository root.
+/电力巡检数据集/
+/protobuf-3.11.4/
+/Power-Inspection/
+
+# Root-level reference binaries.
+/01-yolov1-v10.pdf
+/02-yolov11.pdf
+/03-yolov11部署.pdf
+/CH8303.pdf
+/CUDA C编程权威指南 (高性能计算技术丛书).pdf
+/CUDA_lesson.pptx
+
+# Local build outputs.
+/*.exe
